@@ -5,7 +5,8 @@ The purpose of this wiki is to record modeling decisions made along the way of b
 
 # Pre-Processing
 - Bandpass filter cutoffs : (300Hz, 3kHz) : obtained from Neural Implants and Interfaces HW4
-- Lowpass fitler cufoff : 100Hz : LPF cutoffs are in range (100Hz, 300Hz)
+- Lowpass filter cufoff : 100Hz : LPF cutoffs are in range (100Hz, 300Hz)
     - https://arxiv.org/pdf/1206.0560.pdf#:~:text=The%20Local%20Field%20Potential%20(LFP,potential%20recorded%20with%20intracranial%20electrodes
+- lowpass downsampling rate : 1250Hz : hc3 dataset
 - filter order : 1 : arbitrary
 - filter type : butterworth : default
