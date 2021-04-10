@@ -10,7 +10,7 @@ The purpose of this wiki is to record modeling decisions made along the way of b
 - lowpass downsampling rate : 1250Hz : hc3 dataset
 - filter order : 1 : arbitrary
 - filter type : butterworth : default
-- thresholding method : non-linear energy operator (NEO) : NII-HW4
+- thresholding method : non-linear energy operator (NEO) : NII-HW4 -- also not using neo leads to problems (inverted spike alignment, poor thresholding, etc.)
 - threshold factor : 100 : it looks good
 - spike width (number of samples) : 1 : to avoid double-counting spikes (it looks good)
 - spike window : +- 1ms : Autoencoder paper uses (-1ms, +1.5ms) --> equal distance for convenience
