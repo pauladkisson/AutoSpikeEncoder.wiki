@@ -4,9 +4,13 @@ The purpose of this wiki is to record modeling decisions made along the way of b
 - name of modeling decision/hyperparameter : choice made/value selected : justification
 
 # Pre-Processing
-- Bandpass filter cutoffs : (300Hz, 3kHz) : obtained from Neural Implants and Interfaces HW4
+- Bandpass filter cutoffs : (300Hz, 3kHz) : obtained from Neural Implants and Interfaces HW4 (NII-HW4)
 - Lowpass filter cufoff : 100Hz : LPF cutoffs are in range (100Hz, 300Hz)
     - https://arxiv.org/pdf/1206.0560.pdf#:~:text=The%20Local%20Field%20Potential%20(LFP,potential%20recorded%20with%20intracranial%20electrodes
 - lowpass downsampling rate : 1250Hz : hc3 dataset
 - filter order : 1 : arbitrary
 - filter type : butterworth : default
+- thresholding method : non-linear energy operator (NEO) : NII-HW4
+- threshold factor : 100 : it looks good
+- spike width (number of samples) : 1 : to avoid double-counting spikes (it looks good)
+
