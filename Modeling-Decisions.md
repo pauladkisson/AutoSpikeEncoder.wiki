@@ -13,4 +13,5 @@ The purpose of this wiki is to record modeling decisions made along the way of b
 - thresholding method : non-linear energy operator (NEO) : NII-HW4
 - threshold factor : 100 : it looks good
 - spike width (number of samples) : 1 : to avoid double-counting spikes (it looks good)
+- spike window : +- 1ms : Autoencoder paper uses (-1ms, +1.5ms) --> equal distance for convenience
 
