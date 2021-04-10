@@ -17,3 +17,4 @@ The purpose of this wiki is to record modeling decisions made along the way of b
 - alignment point : maximum slope : autoencoder paper uses voltage maximum, but that yields some unsatisfactory alignments
 - normalization : divide by max of absolute voltage for each channel : moves to range (-1, 1) (AE paper uses min-max normalization to (0, 1) range
 - quite a few channels are dead (no voltage recording at all), will have to figure out how to deal with them (mandatory drop-out? lol)
+- sometimes spikes are detected within 1ms of the end of the trial --> just throw away that spike
